@@ -1,0 +1,6 @@
+{
+  "name": "L'argile Première Brick Showcase",
+  "description": "An interactive 3D stacking game and luxury architectural showcase for L'argile Première, built with React Three Fiber, Framer Motion, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
